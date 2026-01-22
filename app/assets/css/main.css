@@ -55,25 +55,17 @@ h1,h2,h3 {
   border-radius: 1rem;
 }
  strong {
-  /* color: #03Dac6;
-  color: #ffde03; */
   color: #90ee02;
-  /* color: #ee6002; */
 text-shadow: 2px 1px 0px #2f4d02;
-
-
- 
 }
 
 h1 span{
 display: inline-block;
-/* height: 5%; */
 width: 20%;
 }
 
 span img {
   display: inline-block;
-  /* height: 100%; */
 }
 
 .hero-img {
@@ -155,8 +147,6 @@ span img {
   }
 }
   
-
-
 
 @media screen and (min-width: 1440px) {
   .team-member-image {

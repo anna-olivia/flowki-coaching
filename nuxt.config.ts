@@ -8,11 +8,6 @@ export default defineNuxtConfig({
   devtools: {
     enabled: true
   },
-   nitro: {
-    prerender: {
-      routes: ['/contact', '/success']
-    }
-  },
 
   css: ['~/assets/css/main.css'],
 
@@ -21,6 +16,11 @@ export default defineNuxtConfig({
   },
 
   compatibilityDate: '2025-01-15',
+  nitro: {
+    prerender: {
+      routes: ['/contact', '/success']
+    }
+  },
 
   eslint: {
     config: {
