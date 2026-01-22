@@ -77,8 +77,8 @@
       >
         <div class="flex flex-col items-center text-center gap-4 p-6">
           <img
-            src="/images/images/heike.jpg"
-            alt="Heike Rödel"
+            src="/images/images/anna.jpg"
+            alt="Anna Lebert-Wietholtz"
             class="w-40 h-40 rounded-full object-cover"
             width="270"
             height="270"
