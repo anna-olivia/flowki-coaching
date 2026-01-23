@@ -2,7 +2,6 @@
 import FooterColumn from './components/FooterColumn.vue'
 
 useHead({
-  title: 'FlowKi  - Holistic Career Coaching ',
   meta: [
     { name: 'viewport', content: 'width=device-width, initial-scale=1' }
   ],
@@ -23,7 +22,7 @@ useHead({
   ]
 })
 
-const title = 'Career Coaching Workshop for International Professionals | FlowKi Job Coaching Berlin'
+const title = 'FlowKi  - Holistic Career Coaching | Career Coaching Workshop for International Professionals | FlowKi Job Coaching Berlin'
 const description = 'Unlock your career potential with FlowKi: the hands-on job coaching and career development workshop for international professionals and tech talent. Experience group coaching, practical job search strategies, and holistic personal growth—online from Berlin. Join now for guidance, support, and a fresh start in today’s changing job market!'
 
 useSeoMeta({
